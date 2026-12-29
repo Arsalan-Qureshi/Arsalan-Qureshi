@@ -13,7 +13,7 @@ Technical lead and backend engineer with 5+ years building order, payment and pa
 
 Most of my professional code lives in private company repositories.
 
-<img src="assets/h-roster.svg" alt="The roster" width="100%">
+<img src="assets/h-roster.svg" alt="The apps" width="100%">
 
 Four apps, designed, built and published by me on Google Play.
 
@@ -49,13 +49,13 @@ Four apps, designed, built and published by me on Google Play.
 <img src="assets/h-stack.svg" alt="The stack" width="100%">
 
 <p>
-  <img src="https://img.shields.io/badge/Java-080808?style=for-the-badge&logo=openjdk&logoColor=e10600" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-080808?style=for-the-badge&logo=springboot&logoColor=e10600" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/AWS-080808?style=for-the-badge&logoColor=e10600" alt="AWS">
-  <img src="https://img.shields.io/badge/Kubernetes-080808?style=for-the-badge&logo=kubernetes&logoColor=e10600" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Docker-080808?style=for-the-badge&logo=docker&logoColor=e10600" alt="Docker">
-  <img src="https://img.shields.io/badge/Kafka-080808?style=for-the-badge&logo=apachekafka&logoColor=e10600" alt="Kafka">
-  <img src="https://img.shields.io/badge/Terraform-080808?style=for-the-badge&logo=terraform&logoColor=e10600" alt="Terraform">
-  <img src="https://img.shields.io/badge/Oracle_DB-080808?style=for-the-badge&logoColor=e10600" alt="Oracle Database">
-  <img src="https://img.shields.io/badge/Android-080808?style=for-the-badge&logo=android&logoColor=e10600" alt="Android">
+  <img src="https://img.shields.io/badge/Java-08080a?style=for-the-badge&logo=openjdk&logoColor=f2b705" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-080808?style=for-the-badge&logo=springboot&logoColor=f2b705" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/AWS-080808?style=for-the-badge&logoColor=f2b705" alt="AWS">
+  <img src="https://img.shields.io/badge/Kubernetes-080808?style=for-the-badge&logo=kubernetes&logoColor=f2b705" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Docker-080808?style=for-the-badge&logo=docker&logoColor=f2b705" alt="Docker">
+  <img src="https://img.shields.io/badge/Kafka-080808?style=for-the-badge&logo=apachekafka&logoColor=f2b705" alt="Kafka">
+  <img src="https://img.shields.io/badge/Terraform-080808?style=for-the-badge&logo=terraform&logoColor=f2b705" alt="Terraform">
+  <img src="https://img.shields.io/badge/Oracle_DB-080808?style=for-the-badge&logoColor=f2b705" alt="Oracle Database">
+  <img src="https://img.shields.io/badge/Android-080808?style=for-the-badge&logo=android&logoColor=f2b705" alt="Android">
 </p>
