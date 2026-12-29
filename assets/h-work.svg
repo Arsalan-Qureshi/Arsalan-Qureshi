@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="What I Do">
+  <rect width="1200" height="72" fill="#080808"/>
+  <polygon points="0,0 96,0 72,72 0,72" fill="#e10600"/>
+  <text x="22" y="48" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#080808" textLength="40" lengthAdjust="spacingAndGlyphs">01</text>
+  <g transform="translate(124 50) skewX(-10)">
+    <text font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#f3f3f1" letter-spacing="2" textLength="170" lengthAdjust="spacingAndGlyphs">WHAT I DO</text>
+  </g>
+  <rect x="330" y="34" width="830" height="4" fill="#1c1c1c"/>
+  <polygon points="1150,0 1176,0 1152,72 1126,72" fill="#e10600"/>
+</svg>
