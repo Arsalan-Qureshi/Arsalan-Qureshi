@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="The Stack">
-  <rect width="1200" height="72" fill="#080808"/>
-  <polygon points="0,0 96,0 72,72 0,72" fill="#e10600"/>
-  <text x="22" y="48" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#080808" textLength="40" lengthAdjust="spacingAndGlyphs">03</text>
-  <g transform="translate(124 50) skewX(-10)">
-    <text font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#f3f3f1" letter-spacing="2" textLength="180" lengthAdjust="spacingAndGlyphs">THE STACK</text>
-  </g>
-  <rect x="340" y="34" width="820" height="4" fill="#1c1c1c"/>
-  <polygon points="1150,0 1176,0 1152,72 1126,72" fill="#e10600"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="The stack">
+  <rect width="1200" height="60" fill="#08080a"/>
+  <rect x="0" y="0" width="5" height="60" fill="#f2b705"/>
+  <text x="32" y="38" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#f4f4f1" letter-spacing="7" textLength="165" lengthAdjust="spacingAndGlyphs">THE STACK</text>
+  <rect x="225" y="30" width="879" height="1" fill="#2a2a2e"/>
+  <text x="1132" y="37" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#f2b705" letter-spacing="3" textLength="36" lengthAdjust="spacingAndGlyphs">03</text>
 </svg>
