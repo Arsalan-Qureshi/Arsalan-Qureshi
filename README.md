@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Arsalan Ahmed Qureshi. Technical lead and backend engineer." width="100%">
+  <img src="assets/banner.svg?v=3" alt="Arsalan Ahmed Qureshi. Technical lead and backend engineer." width="100%">
 </p>
 
 Technical lead and backend engineer with 5+ years building order, payment and partner-integration services in Java and Spring Boot on AWS. After hours I build and publish Android apps and games as **A.Q**.
 
-<img src="assets/h-work.svg" alt="What I do" width="100%">
+<img src="assets/h-work.svg?v=3" alt="What I do" width="100%">
 
 - Lead a backend engineering team and serve as its Scrum Master
 - Payment integrations: recurring payments, provider API migrations and card retries
@@ -13,7 +13,7 @@ Technical lead and backend engineer with 5+ years building order, payment and pa
 
 Most of my professional code lives in private company repositories.
 
-<img src="assets/h-roster.svg" alt="The apps" width="100%">
+<img src="assets/h-roster.svg?v=3" alt="The apps" width="100%">
 
 Four apps, designed, built and published by me on Google Play.
 
@@ -46,7 +46,7 @@ Four apps, designed, built and published by me on Google Play.
   <a href="https://aqapps.co">aqapps.co</a> &nbsp;/&nbsp; <a href="https://play.google.com/store/apps/dev?id=4740396129518133993">A.Q on Google Play</a>
 </p>
 
-<img src="assets/h-stack.svg" alt="The stack" width="100%">
+<img src="assets/h-stack.svg?v=3" alt="The stack" width="100%">
 
 <p>
   <img src="https://img.shields.io/badge/Java-08080a?style=for-the-badge&logo=openjdk&logoColor=f2b705" alt="Java">
