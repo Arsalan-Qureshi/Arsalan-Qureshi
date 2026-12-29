@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Arsalan Ahmed Qureshi. Technical lead and backend engineer.">
+  <rect width="1200" height="300" fill="#080808"/>
+  <g fill="#121212">
+    <polygon points="760,0 860,0 700,300 600,300"/>
+    <polygon points="900,0 960,0 800,300 740,300"/>
+  </g>
+  <polygon points="1010,0 1200,0 1200,300 850,300" fill="#1c1c1c"/>
+  <polygon points="1080,0 1128,0 968,300 920,300" fill="#e10600"/>
+  <polygon points="1150,0 1166,0 1006,300 990,300" fill="#e10600" opacity="0.55"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#e10600"/>
+  <text x="64" y="74" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e10600" letter-spacing="6" textLength="330" lengthAdjust="spacingAndGlyphs">IN THE BUSINESS OF WINNING</text>
+  <g transform="translate(64 176) skewX(-10)">
+    <text font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="92" font-weight="700" fill="#f3f3f1" textLength="800" lengthAdjust="spacingAndGlyphs">ARSALAN AHMED QURESHI</text>
+  </g>
+  <polygon points="64,214 92,214 82,238 54,238" fill="#e10600"/>
+  <text x="108" y="236" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#9a9a95" letter-spacing="3" textLength="560" lengthAdjust="spacingAndGlyphs">TECHNICAL LEAD  /  BACKEND ENGINEER</text>
+  <text x="64" y="274" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#5c5c58" letter-spacing="3" textLength="470" lengthAdjust="spacingAndGlyphs">JAVA  /  SPRING BOOT  /  AWS  /  PAYMENTS  /  ANDROID</text>
+</svg>
